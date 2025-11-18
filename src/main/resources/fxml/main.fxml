@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="co.ao.sigp.catequese.ui.controller.MainController"
+            prefHeight="768" prefWidth="1024">
+
+    <top>
+        <VBox>
+            <MenuBar>
+                <Menu text="Arquivo">
+                    <MenuItem text="Configurações"/>
+                    <SeparatorMenuItem/>
+                    <MenuItem text="Sair" onAction="#handleExit"/>
+                </Menu>
+                <Menu text="Catequese">
+                    <MenuItem text="Catecumenos" onAction="#handleCatecumenos"/>
+                    <MenuItem text="Catequistas" onAction="#handleCatequistas"/>
+                    <MenuItem text="Turmas" onAction="#handleTurmas"/>
+                    <SeparatorMenuItem/>
+                    <MenuItem text="Presenças"/>
+                    <MenuItem text="Inscrições"/>
+                </Menu>
+                <Menu text="Cadastros">
+                    <MenuItem text="Centros de Catequese"/>
+                    <MenuItem text="Etapas"/>
+                    <MenuItem text="Horários"/>
+                    <MenuItem text="Salas"/>
+                </Menu>
+                <Menu text="Relatórios">
+                    <MenuItem text="Listagem de Catecumenos"/>
+                    <MenuItem text="Listagem de Catequistas"/>
+                    <MenuItem text="Frequência"/>
+                </Menu>
+                <Menu text="Ajuda">
+                    <MenuItem text="Documentação"/>
+                    <MenuItem text="Sobre"/>
+                </Menu>
+            </MenuBar>
+
+            <ToolBar>
+                <Button text="Catecumenos" onAction="#handleCatecumenos"/>
+                <Button text="Catequistas" onAction="#handleCatequistas"/>
+                <Button text="Turmas" onAction="#handleTurmas"/>
+                <Separator orientation="VERTICAL"/>
+                <Button text="Presenças"/>
+                <Button text="Inscrições"/>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20" style="-fx-padding: 40px;">
+            <Label text="Bem-vindo ao SIGP Catequese!" 
+                   style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #1976D2;"/>
+            
+            <VBox alignment="CENTER_LEFT" spacing="10" 
+                  style="-fx-background-color: #E3F2FD; -fx-padding: 20px; -fx-background-radius: 8px;">
+                <Label text="✅ Sistema inicializado com sucesso" 
+                       style="-fx-font-size: 14px;"/>
+                <Label text="✅ Banco de dados conectado" 
+                       style="-fx-font-size: 14px;"/>
+                <Label text="✅ Login realizado com sucesso" 
+                       style="-fx-font-size: 14px;"/>
+                <Label text="✅ Fase 1 completa - Fundação do projeto" 
+                       style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+            </VBox>
+
+            <Label text="Use o menu acima para navegar pelo sistema" 
+                   style="-fx-font-size: 12px; -fx-text-fill: #666;"/>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox style="-fx-background-color: #F5F5F5; -fx-padding: 10px;" spacing="20">
+            <Label text="SIGP Catequese v1.0.0"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="Usuário: root"/>
+            <Label text="Perfil: Administrador"/>
+        </HBox>
+    </bottom>
+</BorderPane>

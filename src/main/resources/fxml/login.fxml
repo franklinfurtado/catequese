@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="co.ao.sigp.catequese.ui.controller.LoginController"
+            prefHeight="600" prefWidth="800"
+            styleClass="root">
+
+    <center>
+        <VBox alignment="CENTER" spacing="20" styleClass="login-box">
+            <padding>
+                <Insets top="40" right="40" bottom="40" left="40"/>
+            </padding>
+
+            <Label text="SIGP Catequese" styleClass="title"/>
+            <Label text="Sistema Integrado de Gestão Paroquial" styleClass="subtitle"/>
+
+            <VBox spacing="15" styleClass="form-container">
+                <padding>
+                    <Insets top="20" right="0" bottom="20" left="0"/>
+                </padding>
+
+                <VBox spacing="5">
+                    <Label text="Utilizador:" styleClass="form-label"/>
+                    <TextField fx:id="txtUsername" 
+                              promptText="Digite seu usuário"
+                              styleClass="form-input"/>
+                </VBox>
+
+                <VBox spacing="5">
+                    <Label text="Senha:" styleClass="form-label"/>
+                    <PasswordField fx:id="txtPassword" 
+                                  promptText="Digite sua senha"
+                                  onAction="#handleLogin"
+                                  styleClass="form-input"/>
+                </VBox>
+
+                <Label fx:id="lblError" 
+                      styleClass="error-label" 
+                      visible="false"
+                      wrapText="true"/>
+            </VBox>
+
+            <HBox spacing="15" alignment="CENTER">
+                <Button text="Entrar" 
+                       onAction="#handleLogin" 
+                       styleClass="btn-primary" 
+                       prefWidth="130"/>
+                <Button text="Sair" 
+                       onAction="#handleExit" 
+                       styleClass="btn-secondary" 
+                       prefWidth="130"/>
+            </HBox>
+
+            <VBox alignment="CENTER" spacing="5">
+                <padding>
+                    <Insets top="20" right="0" bottom="0" left="0"/>
+                </padding>
+                <Label text="Usuário padrão: root" styleClass="info-label"/>
+                <Label text="Senha padrão: admin123" styleClass="info-label"/>
+                <Label text="v1.0.0 - © 2024" styleClass="version-label"/>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>

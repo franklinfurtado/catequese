@@ -3,16 +3,15 @@ echo Creating directory structure for SIGP-Catequese...
 
 REM Main source directories
 mkdir "src\main\java\co\ao\sigp\catequese\config" 2>nul
-mkdir "src\main\java\co\ao\sigp\catequese\domain\model" 2>nul
+mkdir "src\main\java\co\ao\sigp\catequese\domain\model\enums" 2>nul
 mkdir "src\main\java\co\ao\sigp\catequese\domain\repository" 2>nul
 mkdir "src\main\java\co\ao\sigp\catequese\domain\service" 2>nul
 mkdir "src\main\java\co\ao\sigp\catequese\domain\exception" 2>nul
 mkdir "src\main\java\co\ao\sigp\catequese\infrastructure\security" 2>nul
-mkdir "src\main\java\co\ao\sigp\catequese\infrastructure\repository" 2>nul
-mkdir "src\main\java\co\ao\sigp\catequese\backup" 2>nul
-mkdir "src\main\java\co\ao\sigp\catequese\core" 2>nul
+mkdir "src\main\java\co\ao\sigp\catequese\infrastructure\javafx" 2>nul
 mkdir "src\main\java\co\ao\sigp\catequese\ui\controller" 2>nul
-mkdir "src\main\java\co\ao\sigp\catequese\ui\util" 2>nul
+mkdir "src\main\java\co\ao\sigp\catequese\ui\view" 2>nul
+mkdir "src\main\java\co\ao\sigp\catequese\ui\component" 2>nul
 
 REM Resources
 mkdir "src\main\resources\db\migration" 2>nul
