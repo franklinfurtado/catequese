@@ -1,3 +1,14 @@
+# Fase 2 - Guia Rápido
+
+Guia rápido para validar e executar a verificação Fase 2.
+
+1. Assegure que o `JAVA_HOME` aponta para um JDK compatível (recomendado: JDK 17).
+2. Executar: `mvn -DskipTests=true compile` para validar compilação.
+3. Se houver erros relacionados com Lombok em JDK > 17, ajuste o `JAVA_HOME` para JDK 17, ou atualize a versão do Lombok no `pom.xml`.
+4. Rodar o script de verificação: `documentos_desenvolvimento\fase2\bat\verificar-fase2.bat`.
+
+Observações:
+- Este projeto usa Lombok; quando o compilador falhar com erros internos do Javac (ex.: `NoSuchFieldException`), isso normalmente indica incompatibilidade entre a versão do JDK e a versão do Lombok.
 # FASE 2: GUIA RÁPIDO
 
 ## Visão Geral

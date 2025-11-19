@@ -1,0 +1,720 @@
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[INFO] Error stacktraces are turned on.
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< co.ao.sigp:catequese >------------------------
+[INFO] Building SIGP - Catequese 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:21.0.1 during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ catequese ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 6 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ catequese ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 126 source files with javac [forked debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\TurmaService.java:[76,25] error: cannot find symbol
+  symbol:   method countCatecumenosByTurma(Integer)
+  location: variable repository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\TurmaService.java:[89,36] error: cannot find symbol
+  symbol:   variable APAGADO
+  location: class EstadoDeRegisto
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\TurmaService.java:[103,34] error: cannot find symbol
+  symbol:   method findByNomeAndCentroAndAnoLetivo(String,Integer,Integer)
+  location: variable repository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[29,38] error: cannot find symbol
+  symbol:   method getId()
+  location: class Integer
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[59,25] error: cannot find symbol
+  symbol:   method findAllAtivas(Pageable)
+  location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[71,25] error: cannot find symbol
+  symbol:   method findByTurma(Integer)
+  location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[77,25] error: cannot find symbol
+  symbol:   method findByTurmaAndData(Integer,LocalDate)
+  location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[85,25] error: cannot find symbol
+  symbol:   method findByCatecumenoAndPeriodo(Integer,LocalDate,LocalDate)
+  location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[116,39] error: cannot find symbol
+  symbol:   variable APAGADO
+  location: class EstadoDeRegisto
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[131,38] error: cannot find symbol
+  symbol:   method getId()
+  location: class Integer
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[132,20] error: cannot find symbol
+  symbol:   method getIdTurmaCatequese()
+  location: variable presenca of type CatequesePresenca
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[138,42] error: cannot find symbol
+  symbol:   method getId()
+  location: class Integer
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[154,20] error: cannot find symbol
+  symbol:   method getIdTurmaCatequese()
+  location: variable presenca of type CatequesePresenca
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[37,53] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[37,78] error: cannot find symbol
+  symbol:   method getHoraFim()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[43,24] error: cannot find symbol
+  symbol:   method validar(CatequeseHorarioCatequese)
+  location: variable horarioValidator of type HorarioValidator
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[86,25] error: cannot find symbol
+  symbol:   method findByPeriodo(String)
+  location: variable repository of type HorarioCatequeseRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[96,30] error: cannot find symbol
+  symbol:   method getRemovido()
+  location: variable h of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[109,15] error: cannot find symbol
+  symbol:   method setRemovido(byte)
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[122,15] error: cannot find symbol
+  symbol:   method setRemovido(byte)
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[130,19] error: cannot find symbol
+  symbol:   method getDiaSemana()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[130,53] error: cannot find symbol
+  symbol:   method getDiaSemana()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[133,19] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[136,19] error: cannot find symbol
+  symbol:   method getHoraFim()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[146,50] error: cannot find symbol
+  symbol:   method getDiaSemana()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[152,33] error: cannot find symbol
+  symbol:   method getDiaSemana()
+  location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[153,33] error: cannot find symbol
+  symbol:   method getPeriodo()
+  location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[154,33] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[155,33] error: cannot find symbol
+  symbol:   method getHoraFim()
+  location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[164,30] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[165,27] error: cannot find symbol
+  symbol:   method getHoraFim()
+  location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[166,30] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[167,27] error: cannot find symbol
+  symbol:   method getHoraFim()
+  location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[33,25] error: cannot find symbol
+  symbol:   method getDiaSemana()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[33,49] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[37,27] error: cannot find symbol
+  symbol:   method findByHorarioESala(Integer,Integer,Integer)
+  location: variable turmaRepository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[49,25] error: cannot find symbol
+  symbol:   method getNome()
+  location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[50,25] error: cannot find symbol
+  symbol:   method getIdHorario()
+  location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[66,27] error: cannot find symbol
+  symbol:   method findByCatequistalId(Integer,Integer)
+  location: variable turmaRepository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[69,62] error: cannot find symbol
+  symbol:   method getIdHorario()
+  location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[74,37] error: cannot find symbol
+  symbol:   method getNome()
+  location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[86,15] error: cannot find symbol
+  symbol:   method getDiaSemana()
+  location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[86,40] error: cannot find symbol
+  symbol:   method getDiaSemana()
+  location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[91,30] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[92,27] error: cannot find symbol
+  symbol:   method getHoraFim()
+  location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[93,30] error: cannot find symbol
+  symbol:   method getHoraInicio()
+  location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[94,27] error: cannot find symbol
+  symbol:   method getHoraFim()
+  location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[29,21] error: cannot find symbol
+  symbol:   method isNovoRegisto()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[31,21] error: cannot find symbol
+  symbol:   method prepararNovoRegisto()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[33,21] error: cannot find symbol
+  symbol:   method prepararEditarRegisto()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[38,25] error: method save in interface CrudRepository<T,ID> cannot be applied to given types;
+  required: S
+  found:    SegurancaPermissao
+  reason: inference variable S has incompatible bounds
+    lower bounds: Permissao
+    lower bounds: SegurancaPermissao
+  where S,T,ID are type-variables:
+    S extends Permissao declared in method <S>save(S)
+    T extends Object declared in interface CrudRepository
+    ID extends Object declared in interface CrudRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[44,33] error: incompatible types: Page<Permissao> cannot be converted to Page<SegurancaPermissao>
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[50,33] error: incompatible types: List<Permissao> cannot be converted to List<SegurancaPermissao>
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[56,25] error: cannot find symbol
+  symbol:   method findByModulo(String)
+  location: variable repository of type PermissaoRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[62,25] error: cannot find symbol
+  symbol:   method findByPerfil(Integer)
+  location: variable repository of type PermissaoRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[68,35] error: incompatible types: Integer cannot be converted to Long
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[74,38] error: incompatible types: Optional<Permissao> cannot be converted to Optional<SegurancaPermissao>
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[82,40] error: cannot find symbol
+  symbol:   variable APAGADO
+  location: class EstadoDeRegisto
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[83,18] error: method save in interface CrudRepository<T,ID> cannot be applied to given types;
+  required: S
+  found:    SegurancaPermissao
+  reason: inference variable S has incompatible bounds
+    lower bounds: Permissao
+    lower bounds: SegurancaPermissao
+  where S,T,ID are type-variables:
+    S extends Permissao declared in method <S>save(S)
+    T extends Object declared in interface CrudRepository
+    ID extends Object declared in interface CrudRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[91,17] error: cannot find symbol
+  symbol:   method recuperar()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[92,18] error: method save in interface CrudRepository<T,ID> cannot be applied to given types;
+  required: S
+  found:    SegurancaPermissao
+  reason: inference variable S has incompatible bounds
+    lower bounds: Permissao
+    lower bounds: SegurancaPermissao
+  where S,T,ID are type-variables:
+    S extends Permissao declared in method <S>save(S)
+    T extends Object declared in interface CrudRepository
+    ID extends Object declared in interface CrudRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[96,57] error: cannot find symbol
+  symbol:   method getCodigo()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[99,57] error: cannot find symbol
+  symbol:   method getCodigo()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[105,21] error: cannot find symbol
+  symbol:   method getCodigo()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[105,54] error: cannot find symbol
+  symbol:   method getCodigo()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[113,21] error: cannot find symbol
+  symbol:   method getModulo()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[113,54] error: cannot find symbol
+  symbol:   method getModulo()
+  location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[32,28] error: cannot find symbol
+  symbol:   method getNome()
+  location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[32,50] error: cannot find symbol
+  symbol:   method getCodigoCatecumeno()
+  location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[49,45] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[56,26] error: cannot find symbol
+  symbol:   method getNome()
+  location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[84,22] error: cannot find symbol
+  symbol:   method getSacramentos()
+  location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[86,26] error: cannot find symbol
+  symbol:   method getNome()
+  location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[113,39] error: cannot find symbol
+  symbol:   method getSacramentos()
+  location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[113,68] error: cannot find symbol
+  symbol:   method getNome()
+  location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[114,95] error: cannot find symbol
+  symbol:   method getNome()
+  location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[124,30] error: cannot find symbol
+  symbol:   method getIdSacramento()
+  location: variable cs of type CatequeseCatecumenoSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[21,32] error: cannot find symbol
+  symbol:   method getIdParoquia()
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[22,26] error: cannot find symbol
+  symbol:   method getIdParoquia()
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[23,32] error: cannot find symbol
+  symbol:   method getTelefone()
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[24,29] error: cannot find symbol
+  symbol:   method getEmail()
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[25,35] error: cannot find symbol
+  symbol:   method getResponsavel()
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[26,29] error: cannot find symbol
+  symbol:   method getAtivo()
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[27,35] error: cannot find symbol
+  symbol:   method getObservacoes()
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[48,14] error: cannot find symbol
+  symbol:   method setTelefone(String)
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[49,14] error: cannot find symbol
+  symbol:   method setEmail(String)
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[50,14] error: cannot find symbol
+  symbol:   method setResponsavel(String)
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[51,14] error: cannot find symbol
+  symbol:   method setAtivo(Boolean)
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[52,14] error: cannot find symbol
+  symbol:   method setObservacoes(String)
+  location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[19,26] error: cannot find symbol
+  symbol:   method getId()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[20,40] error: cannot find symbol
+  symbol:   method getCodigoCatequista()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[21,36] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[22,26] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[23,38] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[24,26] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[25,28] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[26,26] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[27,37] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[28,26] error: cannot find symbol
+  symbol:   method getIdDadosPessoais()
+  location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[29,38] error: cannot find symbol
+  symbol:   method getNivelAcademico()
+  location: variable entity of type CatequeseCatequista
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.106 s
+[INFO] Finished at: 2025-11-19T15:08:15+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project catequese: Compilation failure: Compilation failure: 
+[ERROR] Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\TurmaService.java:[76,25] error: cannot find symbol
+[ERROR]   symbol:   method countCatecumenosByTurma(Integer)
+[ERROR]   location: variable repository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\TurmaService.java:[89,36] error: cannot find symbol
+[ERROR]   symbol:   variable APAGADO
+[ERROR]   location: class EstadoDeRegisto
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\TurmaService.java:[103,34] error: cannot find symbol
+[ERROR]   symbol:   method findByNomeAndCentroAndAnoLetivo(String,Integer,Integer)
+[ERROR]   location: variable repository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[29,38] error: cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: class Integer
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[59,25] error: cannot find symbol
+[ERROR]   symbol:   method findAllAtivas(Pageable)
+[ERROR]   location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[71,25] error: cannot find symbol
+[ERROR]   symbol:   method findByTurma(Integer)
+[ERROR]   location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[77,25] error: cannot find symbol
+[ERROR]   symbol:   method findByTurmaAndData(Integer,LocalDate)
+[ERROR]   location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[85,25] error: cannot find symbol
+[ERROR]   symbol:   method findByCatecumenoAndPeriodo(Integer,LocalDate,LocalDate)
+[ERROR]   location: variable repository of type PresencaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[116,39] error: cannot find symbol
+[ERROR]   symbol:   variable APAGADO
+[ERROR]   location: class EstadoDeRegisto
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[131,38] error: cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: class Integer
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[132,20] error: cannot find symbol
+[ERROR]   symbol:   method getIdTurmaCatequese()
+[ERROR]   location: variable presenca of type CatequesePresenca
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[138,42] error: cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: class Integer
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PresencaService.java:[154,20] error: cannot find symbol
+[ERROR]   symbol:   method getIdTurmaCatequese()
+[ERROR]   location: variable presenca of type CatequesePresenca
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[37,53] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[37,78] error: cannot find symbol
+[ERROR]   symbol:   method getHoraFim()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[43,24] error: cannot find symbol
+[ERROR]   symbol:   method validar(CatequeseHorarioCatequese)
+[ERROR]   location: variable horarioValidator of type HorarioValidator
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[86,25] error: cannot find symbol
+[ERROR]   symbol:   method findByPeriodo(String)
+[ERROR]   location: variable repository of type HorarioCatequeseRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[96,30] error: cannot find symbol
+[ERROR]   symbol:   method getRemovido()
+[ERROR]   location: variable h of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[109,15] error: cannot find symbol
+[ERROR]   symbol:   method setRemovido(byte)
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[122,15] error: cannot find symbol
+[ERROR]   symbol:   method setRemovido(byte)
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[130,19] error: cannot find symbol
+[ERROR]   symbol:   method getDiaSemana()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[130,53] error: cannot find symbol
+[ERROR]   symbol:   method getDiaSemana()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[133,19] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[136,19] error: cannot find symbol
+[ERROR]   symbol:   method getHoraFim()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[146,50] error: cannot find symbol
+[ERROR]   symbol:   method getDiaSemana()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[152,33] error: cannot find symbol
+[ERROR]   symbol:   method getDiaSemana()
+[ERROR]   location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[153,33] error: cannot find symbol
+[ERROR]   symbol:   method getPeriodo()
+[ERROR]   location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[154,33] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[155,33] error: cannot find symbol
+[ERROR]   symbol:   method getHoraFim()
+[ERROR]   location: variable existente of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[164,30] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[165,27] error: cannot find symbol
+[ERROR]   symbol:   method getHoraFim()
+[ERROR]   location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[166,30] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\HorarioCatequeseService.java:[167,27] error: cannot find symbol
+[ERROR]   symbol:   method getHoraFim()
+[ERROR]   location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[33,25] error: cannot find symbol
+[ERROR]   symbol:   method getDiaSemana()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[33,49] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable horario of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[37,27] error: cannot find symbol
+[ERROR]   symbol:   method findByHorarioESala(Integer,Integer,Integer)
+[ERROR]   location: variable turmaRepository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[49,25] error: cannot find symbol
+[ERROR]   symbol:   method getNome()
+[ERROR]   location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[50,25] error: cannot find symbol
+[ERROR]   symbol:   method getIdHorario()
+[ERROR]   location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[66,27] error: cannot find symbol
+[ERROR]   symbol:   method findByCatequistalId(Integer,Integer)
+[ERROR]   location: variable turmaRepository of type TurmaRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[69,62] error: cannot find symbol
+[ERROR]   symbol:   method getIdHorario()
+[ERROR]   location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[74,37] error: cannot find symbol
+[ERROR]   symbol:   method getNome()
+[ERROR]   location: variable turma of type CatequeseTurmaCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[86,15] error: cannot find symbol
+[ERROR]   symbol:   method getDiaSemana()
+[ERROR]   location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[86,40] error: cannot find symbol
+[ERROR]   symbol:   method getDiaSemana()
+[ERROR]   location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[91,30] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[92,27] error: cannot find symbol
+[ERROR]   symbol:   method getHoraFim()
+[ERROR]   location: variable h1 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[93,30] error: cannot find symbol
+[ERROR]   symbol:   method getHoraInicio()
+[ERROR]   location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\HorarioValidator.java:[94,27] error: cannot find symbol
+[ERROR]   symbol:   method getHoraFim()
+[ERROR]   location: variable h2 of type CatequeseHorarioCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[29,21] error: cannot find symbol
+[ERROR]   symbol:   method isNovoRegisto()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[31,21] error: cannot find symbol
+[ERROR]   symbol:   method prepararNovoRegisto()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[33,21] error: cannot find symbol
+[ERROR]   symbol:   method prepararEditarRegisto()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[38,25] error: method save in interface CrudRepository<T,ID> cannot be applied to given types;
+[ERROR]   required: S
+[ERROR]   found:    SegurancaPermissao
+[ERROR]   reason: inference variable S has incompatible bounds
+[ERROR]     lower bounds: Permissao
+[ERROR]     lower bounds: SegurancaPermissao
+[ERROR]   where S,T,ID are type-variables:
+[ERROR]     S extends Permissao declared in method <S>save(S)
+[ERROR]     T extends Object declared in interface CrudRepository
+[ERROR]     ID extends Object declared in interface CrudRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[44,33] error: incompatible types: Page<Permissao> cannot be converted to Page<SegurancaPermissao>
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[50,33] error: incompatible types: List<Permissao> cannot be converted to List<SegurancaPermissao>
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[56,25] error: cannot find symbol
+[ERROR]   symbol:   method findByModulo(String)
+[ERROR]   location: variable repository of type PermissaoRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[62,25] error: cannot find symbol
+[ERROR]   symbol:   method findByPerfil(Integer)
+[ERROR]   location: variable repository of type PermissaoRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[68,35] error: incompatible types: Integer cannot be converted to Long
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[74,38] error: incompatible types: Optional<Permissao> cannot be converted to Optional<SegurancaPermissao>
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[82,40] error: cannot find symbol
+[ERROR]   symbol:   variable APAGADO
+[ERROR]   location: class EstadoDeRegisto
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[83,18] error: method save in interface CrudRepository<T,ID> cannot be applied to given types;
+[ERROR]   required: S
+[ERROR]   found:    SegurancaPermissao
+[ERROR]   reason: inference variable S has incompatible bounds
+[ERROR]     lower bounds: Permissao
+[ERROR]     lower bounds: SegurancaPermissao
+[ERROR]   where S,T,ID are type-variables:
+[ERROR]     S extends Permissao declared in method <S>save(S)
+[ERROR]     T extends Object declared in interface CrudRepository
+[ERROR]     ID extends Object declared in interface CrudRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[91,17] error: cannot find symbol
+[ERROR]   symbol:   method recuperar()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[92,18] error: method save in interface CrudRepository<T,ID> cannot be applied to given types;
+[ERROR]   required: S
+[ERROR]   found:    SegurancaPermissao
+[ERROR]   reason: inference variable S has incompatible bounds
+[ERROR]     lower bounds: Permissao
+[ERROR]     lower bounds: SegurancaPermissao
+[ERROR]   where S,T,ID are type-variables:
+[ERROR]     S extends Permissao declared in method <S>save(S)
+[ERROR]     T extends Object declared in interface CrudRepository
+[ERROR]     ID extends Object declared in interface CrudRepository
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[96,57] error: cannot find symbol
+[ERROR]   symbol:   method getCodigo()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[99,57] error: cannot find symbol
+[ERROR]   symbol:   method getCodigo()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[105,21] error: cannot find symbol
+[ERROR]   symbol:   method getCodigo()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[105,54] error: cannot find symbol
+[ERROR]   symbol:   method getCodigo()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[113,21] error: cannot find symbol
+[ERROR]   symbol:   method getModulo()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\service\PermissaoService.java:[113,54] error: cannot find symbol
+[ERROR]   symbol:   method getModulo()
+[ERROR]   location: variable permissao of type SegurancaPermissao
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[32,28] error: cannot find symbol
+[ERROR]   symbol:   method getNome()
+[ERROR]   location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[32,50] error: cannot find symbol
+[ERROR]   symbol:   method getCodigoCatecumeno()
+[ERROR]   location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[49,45] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[56,26] error: cannot find symbol
+[ERROR]   symbol:   method getNome()
+[ERROR]   location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[84,22] error: cannot find symbol
+[ERROR]   symbol:   method getSacramentos()
+[ERROR]   location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[86,26] error: cannot find symbol
+[ERROR]   symbol:   method getNome()
+[ERROR]   location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[113,39] error: cannot find symbol
+[ERROR]   symbol:   method getSacramentos()
+[ERROR]   location: variable catecumeno of type CatequeseCatecumeno
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[113,68] error: cannot find symbol
+[ERROR]   symbol:   method getNome()
+[ERROR]   location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[114,95] error: cannot find symbol
+[ERROR]   symbol:   method getNome()
+[ERROR]   location: variable sacramento of type CatequeseSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\validator\SacramentoValidator.java:[124,30] error: cannot find symbol
+[ERROR]   symbol:   method getIdSacramento()
+[ERROR]   location: variable cs of type CatequeseCatecumenoSacramento
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[21,32] error: cannot find symbol
+[ERROR]   symbol:   method getIdParoquia()
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[22,26] error: cannot find symbol
+[ERROR]   symbol:   method getIdParoquia()
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[23,32] error: cannot find symbol
+[ERROR]   symbol:   method getTelefone()
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[24,29] error: cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[25,35] error: cannot find symbol
+[ERROR]   symbol:   method getResponsavel()
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[26,29] error: cannot find symbol
+[ERROR]   symbol:   method getAtivo()
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[27,35] error: cannot find symbol
+[ERROR]   symbol:   method getObservacoes()
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[48,14] error: cannot find symbol
+[ERROR]   symbol:   method setTelefone(String)
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[49,14] error: cannot find symbol
+[ERROR]   symbol:   method setEmail(String)
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[50,14] error: cannot find symbol
+[ERROR]   symbol:   method setResponsavel(String)
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[51,14] error: cannot find symbol
+[ERROR]   symbol:   method setAtivo(Boolean)
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CentroCatequeseMapper.java:[52,14] error: cannot find symbol
+[ERROR]   symbol:   method setObservacoes(String)
+[ERROR]   location: variable entity of type CatequeseCentroCatequese
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[19,26] error: cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[20,40] error: cannot find symbol
+[ERROR]   symbol:   method getCodigoCatequista()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[21,36] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[22,26] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[23,38] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[24,26] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[25,28] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[26,26] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[27,37] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[28,26] error: cannot find symbol
+[ERROR]   symbol:   method getIdDadosPessoais()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] C:\Users\LENOVO\Documents\development\JavaFX\catequese\src\main\java\co\ao\sigp\catequese\domain\mapper\CatequistaMapper.java:[29,38] error: cannot find symbol
+[ERROR]   symbol:   method getNivelAcademico()
+[ERROR]   location: variable entity of type CatequeseCatequista
+[ERROR] -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project catequese: Compilation failure
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:333)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:77)
+    at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:568)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+Caused by: org.apache.maven.plugin.compiler.CompilationFailureException: Compilation failure
+    at org.apache.maven.plugin.compiler.AbstractCompilerMojo.execute (AbstractCompilerMojo.java:1212)
+    at org.apache.maven.plugin.compiler.CompilerMojo.execute (CompilerMojo.java:193)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:126)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:328)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:77)
+    at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:568)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+[ERROR] 
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

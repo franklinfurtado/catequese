@@ -35,8 +35,7 @@ public class DuplicataValidator {
             throw new ValidationException("Nome completo e data de nascimento são obrigatórios");
         }
 
-        List<CatequeseCatecumeno> possiveisDuplicatas = 
-            catecumenoRepository.findPossiveisDuplicatas(nomeCompleto, dataNascimento);
+        List<CatequeseCatecumeno> possiveisDuplicatas = catecumenoRepository.findPossiveisDuplicatas(nomeCompleto, dataNascimento);
 
         if (!possiveisDuplicatas.isEmpty()) {
             StringBuilder mensagem = new StringBuilder();

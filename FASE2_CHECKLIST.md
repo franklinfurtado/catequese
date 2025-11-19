@@ -1,3 +1,16 @@
+# Fase 2 - Checklist
+
+Este ficheiro contém a checklist mínima para a Fase 2 do projeto SIGP CATEQUESE.
+
+- [ ] Repositories implementados
+- [ ] Services implementados
+- [ ] Exceptions implementadas
+- [ ] Documentação de suporte adicionada
+- [ ] Build compila sem erros
+- [ ] Testes unitários essenciais passam
+
+Notas:
+- Corrigir erros de compilação relacionados com Lombok e JDK antes de validar build.
 # FASE 2: BACKEND CORE - CHECKLIST
 
 ## Status Geral
